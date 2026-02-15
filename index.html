@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Mobile Store</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth;}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#020617;
+    color:#fff;
+}
+
+/* TOP URGENCY BAR */
+.topbar{
+    background:#00e5ff;
+    color:#000;
+    text-align:center;
+    padding:6px;
+    font-weight:600;
+    font-size:13px;
+}
+
+/* VIDEO */
+video{
+    position:fixed;
+    top:0;left:0;
+    width:100%;height:100%;
+    object-fit:cover;
+    opacity:0.12;
+    z-index:-2;
+}
+
+/* NAV */
+nav{
+    display:flex;
+    justify-content:space-between;
+    padding:16px 35px;
+    position:fixed;
+    width:100%;
+    background:rgba(0,0,0,0.6);
+    backdrop-filter:blur(10px);
+    z-index:100;
+}
+
+.logo{
+    color:#00e5ff;
+    font-weight:700;
+}
+
+/* HERO */
+.hero{
+    height:95vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:48px;
+    margin-bottom:10px;
+}
+
+.hero p{
+    color:#00e5ff;
+    margin-bottom:20px;
+}
+
+/* CTA BUTTONS */
+.cta-row{
+    display:flex;
+    gap:15px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.btn{
+    padding:12px 26px;
+    border-radius:30px;
+    font-weight:600;
+    text-decoration:none;
+}
+
+.btn-primary{
+    background:#00e5ff;
+    color:#000;
+}
+
+.btn-outline{
+    border:1px solid #00e5ff;
+    color:#00e5ff;
+}
+
+/* TRUST BADGES */
+.badges{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    padding:25px;
+    flex-wrap:wrap;
+    color:#aaa;
+    font-size:14px;
+}
+
+/* PRODUCTS */
+.products{padding:80px 25px;}
+
+.products h2{
+    text-align:center;
+    margin-bottom:40px;
+    color:#00e5ff;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#0f172a;
+    padding:14px;
+    border-radius:14px;
+    transition:0.35s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+.price{
+    color:#00e5ff;
+    margin-top:6px;
+    font-weight:600;
+}
+
+button{
+    margin-top:10px;
+    width:100%;
+    padding:11px;
+    border:none;
+    background:#00e5ff;
+    color:#000;
+    font-weight:600;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+/* STICKY WHATSAPP BAR */
+.sticky-wa{
+    position:fixed;
+    bottom:0;
+    left:0;
+    width:100%;
+    background:#25D366;
+    color:#fff;
+    text-align:center;
+    padding:12px;
+    font-weight:600;
+    text-decoration:none;
+    z-index:999;
+}
+
+/* FLOAT CALL */
+.call-btn{
+    position:fixed;
+    right:18px;
+    bottom:80px;
+    width:58px;height:58px;
+    background:#00e5ff;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:#000;
+    font-size:24px;
+    text-decoration:none;
+    z-index:999;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+    .hero h1{font-size:32px;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="topbar">
+🔥 Today Offer: Free WhatsApp Setup for New Customers
+</div>
+
+<video autoplay muted loop playsinline>
+    <source src="shop.mp4" type="video/mp4">
+</video>
+
+<nav>
+    <div class="logo">SMART MOBILES</div>
+</nav>
+
+<section class="hero">
+    <h1>Buy Latest Smartphones</h1>
+    <p>Best Price • Genuine Products • Instant Support</p>
+
+    <div class="cta-row">
+        <a class="btn btn-primary" href="https://wa.me/919108150291">Chat on WhatsApp</a>
+        <a class="btn btn-outline" href="tel:9108150291">Call Now</a>
+    </div>
+</section>
+
+<div class="badges">
+    <div>✅ 100% Genuine</div>
+    <div>🚚 Fast Delivery</div>
+    <div>💬 Instant WhatsApp Reply</div>
+</div>
+
+<section class="products">
+    <h2>Featured Phones</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <img src="phone1.jpg">
+            <h3>iPhone 14</h3>
+            <div class="price">₹69,999</div>
+            <button onclick="window.open('https://wa.me/919108150291')">
+                Order on WhatsApp
+            </button>
+        </div>
+
+        <div class="card">
+            <img src="phone2.jpg">
+            <h3>Samsung S23</h3>
+            <div class="price">₹74,999</div>
+            <button onclick="window.open('https://wa.me/919108150291')">
+                Order on WhatsApp
+            </button>
+        </div>
+
+        <div class="card">
+            <img src="phone3.jpg">
+            <h3>OnePlus 12</h3>
+            <div class="price">₹64,999</div>
+            <button onclick="window.open('https://wa.me/919108150291')">
+                Order on WhatsApp
+            </button>
+        </div>
+
+        <div class="card">
+            <img src="phone4.jpg">
+            <h3>Redmi Note Series</h3>
+            <div class="price">₹18,999</div>
+            <button onclick="window.open('https://wa.me/919108150291')">
+                Order on WhatsApp
+            </button>
+        </div>
+
+    </div>
+</section>
+
+<a href="tel:9108150291" class="call-btn">📞</a>
+
+<a href="https://wa.me/919108150291" class="sticky-wa">
+💬 Chat on WhatsApp — 91081 50291
+</a>
+
+</body>
+</html>
